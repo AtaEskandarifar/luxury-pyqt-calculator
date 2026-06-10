@@ -14,7 +14,7 @@ A luxury themed desktop calculator built with PyQt5.
 
 Clone the repository:
 
-git clone https://github.com/yourusername/royal-precision-calculator.git
+git clone https://github.com/AtaEskandarifar/royal-precision-calculator.git
 
 Install dependencies:
 
